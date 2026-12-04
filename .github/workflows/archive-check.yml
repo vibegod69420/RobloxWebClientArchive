@@ -1,0 +1,149 @@
+name: Check and Archive Roblox WebClientApp
+
+on:
+  schedule:
+    # Run hourly at :17 past the hour to avoid top-of-hour queue congestion
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      version_hash:
+        description: "Optional version hash to archive (e.g. version-aef21dbbee1e453e). Leave empty to check current live build."
+        required: false
+        default: ""
+      roblox_version:
+        description: "Optional Roblox build version string (e.g. 0.749.0.7491426)"
+        required: false
+        default: ""
+      source:
+        description: "Download source"
+        type: choice
+        options:
+          - auto
+          - cdn
+          - wayback
+        default: auto
+      force:
+        description: "Force re-archive even if version is already archived"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "archive-webclient"
+  cancel-in-progress: false
+
+jobs:
+  check-and-archive:
+    runs-on: ubuntu-latest
+    outputs:
+      archived: ${{ steps.commit.outputs.archived }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: "scripts/requirements.txt"
+
+      - name: Install dependencies
+        run: python -m pip install --upgrade pip && pip install -r scripts/requirements.txt
+
+      - name: Determine target version
+        id: check
+        env:
+          INPUT_HASH: ${{ inputs.version_hash }}
+          INPUT_RVER: ${{ inputs.roblox_version }}
+          INPUT_FORCE: ${{ inputs.force }}
+        run: |
+          if [ -n "$INPUT_HASH" ]; then
+            echo "is_new=true" >> "$GITHUB_OUTPUT"
+            echo "version_hash=$INPUT_HASH" >> "$GITHUB_OUTPUT"
+            echo "roblox_version=$INPUT_RVER" >> "$GITHUB_OUTPUT"
+          else
+            python scripts/archiver.py check
+            if [ "$INPUT_FORCE" = "true" ]; then
+              echo "is_new=true" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
+      - name: Archive WebClientApp build
+        id: archive
+        if: steps.check.outputs.is_new == 'true'
+        env:
+          TARGET_HASH: ${{ steps.check.outputs.version_hash }}
+          TARGET_RVER: ${{ steps.check.outputs.roblox_version }}
+          INPUT_SOURCE: ${{ inputs.source || 'auto' }}
+          INPUT_FORCE: ${{ inputs.force }}
+        run: |
+          ARGS=(archive --version-hash "$TARGET_HASH" --source "$INPUT_SOURCE" --repo "${{ github.repository }}" --output-dir dist --workers 24)
+          if [ -n "$TARGET_RVER" ]; then
+            ARGS+=(--roblox-version "$TARGET_RVER")
+          fi
+          if [ "$INPUT_FORCE" = "true" ]; then
+            ARGS+=(--force)
+          fi
+          python scripts/archiver.py "${ARGS[@]}"
+
+      - name: Rebuild catalog and diffs
+        if: steps.check.outputs.is_new == 'true' && steps.archive.outputs.version_hash != ''
+        run: python scripts/catalog.py --repo "${{ github.repository }}"
+
+      - name: Publish GitHub Release with ZIP archives
+        if: steps.check.outputs.is_new == 'true' && steps.archive.outputs.version_hash != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VHASH: ${{ steps.archive.outputs.version_hash }}
+          RVER: ${{ steps.archive.outputs.roblox_version }}
+          FULL_ZIP: ${{ steps.archive.outputs.full_zip }}
+          CORE_ZIP: ${{ steps.archive.outputs.core_zip }}
+          CHECKSUMS: ${{ steps.archive.outputs.checksums }}
+          REPORT: ${{ steps.archive.outputs.report }}
+        run: |
+          python scripts/release_notes.py "archive/$VHASH/version.json" --output /tmp/release-notes.md
+          TITLE="WebClientApp $RVER ($VHASH)"
+          if gh release view "$VHASH" >/dev/null 2>&1; then
+            gh release edit "$VHASH" --title "$TITLE" --notes-file /tmp/release-notes.md
+            gh release upload "$VHASH" "$FULL_ZIP" "$CORE_ZIP" "$CHECKSUMS" "$REPORT" --clobber
+          else
+            gh release create "$VHASH" "$FULL_ZIP" "$CORE_ZIP" "$CHECKSUMS" "$REPORT" \
+              --title "$TITLE" \
+              --notes-file /tmp/release-notes.md
+          fi
+
+      - name: Commit archive metadata and catalog
+        id: commit
+        if: steps.check.outputs.is_new == 'true' && steps.archive.outputs.version_hash != ''
+        env:
+          VHASH: ${{ steps.archive.outputs.version_hash }}
+          RVER: ${{ steps.archive.outputs.roblox_version }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add archive/ docs/data/versions.json
+          if git diff --cached --quiet; then
+            echo "archived=false" >> "$GITHUB_OUTPUT"
+            echo "No git metadata changes to commit."
+          else
+            git commit -m "Archive WebClientApp $RVER ($VHASH)"
+            git pull --rebase origin main
+            git push origin main
+            echo "archived=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  deploy-pages:
+    needs: check-and-archive
+    if: needs.check-and-archive.outputs.archived == 'true'
+    uses: ./.github/workflows/deploy-pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

@@ -1,0 +1,62 @@
+{
+  "versionHash": "version-f4a4dba57f874ad0",
+  "robloxVersion": "0.745.0.7451142",
+  "source": "wayback",
+  "status": "partial",
+  "archivedAt": "2026-12-04T10:55:21Z",
+  "summary": {
+    "totalDownloadedFiles": 4,
+    "totalDownloadedBytes": 104573579,
+    "coreFilesDownloaded": 3,
+    "vfsDeclaredFiles": 30566,
+    "vfsDownloadedFiles": 1,
+    "vfsMissingFiles": 30565,
+    "coreMissingFiles": 3
+  },
+  "missingCoreFiles": [
+    {
+      "path": "WasmPlayer.js",
+      "error": "Not captured with HTTP 200 in Wayback Machine"
+    },
+    {
+      "path": "WebClient.js",
+      "error": "Not captured with HTTP 200 in Wayback Machine"
+    },
+    {
+      "path": "audio-processor-fast.js",
+      "error": "Not captured with HTTP 200 in Wayback Machine"
+    }
+  ],
+  "missingVfsFiles": null,
+  "missingVfsNote": "30,565 VFS files from WebClient.metadata.json were unavailable (omitted for brevity; compare WebClient.metadata.json against downloadedFiles).",
+  "downloadedFiles": [
+    {
+      "path": "WebClient.metadata.json",
+      "size": 3295454,
+      "sha256": "64a25c194035ecdd893edee7687824b90de518db8ea17067caf97d4b68c31cf3",
+      "sourceType": "wayback",
+      "sourceUrl": "https://web.archive.org/web/20261028022835id_/https://setup.rbxcdn.com/webclient/version-f4a4dba57f874ad0-RobloxWebClient/WebClient.metadata.json"
+    },
+    {
+      "path": "WebClient.wasm",
+      "size": 101275588,
+      "sha256": "ffeb536af6b51f19fbeeeae1edc58f20545a241a6440fe23fd613442dc512073",
+      "sourceType": "wayback",
+      "sourceUrl": "https://web.archive.org/web/20261028095041id_/https://setup.rbxcdn.com/webclient/version-f4a4dba57f874ad0-RobloxWebClient/WebClient.wasm"
+    },
+    {
+      "path": "WebFlags.json",
+      "size": 156,
+      "sha256": "aca38f81b547dd44a2a57c2c347e81081d6a7a96e6ad4f6bca6a780237e7a0f4",
+      "sourceType": "wayback",
+      "sourceUrl": "https://web.archive.org/web/20261028094936id_/https://setup.rbxcdn.com/webclient/version-f4a4dba57f874ad0-RobloxWebClient/WebFlags.json"
+    },
+    {
+      "path": "content/hidden/rcc/modules/BotInfo.lua",
+      "size": 2381,
+      "sha256": "bbafb42867da5e761e0632fd062e0bc50a9e43b63fb58df5655881c8c66c2354",
+      "sourceType": "wayback",
+      "sourceUrl": "https://web.archive.org/web/20261028022851id_/https://setup.rbxcdn.com/webclient/version-f4a4dba57f874ad0-RobloxWebClient/content/hidden/rcc/modules/BotInfo.lua"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "versionHash": "version-db62701aba0b4bcd",
+  "robloxVersion": "0.746.0.7461265",
+  "releaseDate": "2026-11-03T17:46:13Z",
+  "archivedAt": "2026-12-04T10:57:49Z",
+  "source": "cdn",
+  "status": "complete",
+  "cdnBaseUrl": "https://setup.rbxcdn.com/webclient/version-db62701aba0b4bcd-RobloxWebClient",
+  "manifestFile": "WebClient.metadata.json",
+  "manifestFormat": "metadata",
+  "counts": {
+    "coreFiles": 5,
+    "vfsDeclaredFiles": 2863,
+    "vfsDownloadedFiles": 2863,
+    "totalDownloadedFiles": 2868,
+    "missingFiles": 0
+  },
+  "sizes": {
+    "wasmBytes": 101032576,
+    "vfsDeclaredBytes": 117950490,
+    "totalDownloadedBytes": 219371834
+  },
+  "directoryBreakdown": {
+    "ExtraContent": {
+      "files": 754,
+      "bytes": 27694572
+    },
+    "PlatformContent": {
+      "files": 51,
+      "bytes": 26775973
+    },
+    "content": {
+      "files": 2056,
+      "bytes": 28459576
+    },
+    "shaders": {
+      "files": 2,
+      "bytes": 35020369
+    }
+  },
+  "coreFiles": {
+    "WasmPlayer.js": {
+      "size": 34141,
+      "sha256": "1a09831632d792d9862a44483b317b6d2cbf9b6bc94c103fedc85d3a49ab7965",
+      "sourceUrl": "https://setup.rbxcdn.com/webclient/version-db62701aba0b4bcd-RobloxWebClient/WasmPlayer.js",
+      "sourceType": "cdn",
+      "lastModified": "2026-11-03T17:46:13Z",
+      "trackedInGit": true
+    },
+    "WebClient.js": {
+      "size": 130421,
+      "sha256": "1a968a47000ef410642c95a412e23e542950620561ff0e39df1e07b670acbc58",
+      "sourceUrl": "https://setup.rbxcdn.com/webclient/version-db62701aba0b4bcd-RobloxWebClient/WebClient.js",
+      "sourceType": "cdn",
+      "lastModified": "2026-11-03T17:46:13Z",
+      "trackedInGit": true
+    },
+    "WebClient.metadata.json": {
+      "size": 222168,
+      "sha256": "52b4372d457df612b89439b0cd553afb5eadec2f3449abc48a08a8c35d2ca7f8",
+      "sourceUrl": "https://setup.rbxcdn.com/webclient/version-db62701aba0b4bcd-RobloxWebClient/WebClient.metadata.json",
+      "sourceType": "cdn",
+      "lastModified": "2026-11-03T17:46:14Z",
+      "trackedInGit": true
+    },
+    "WebClient.wasm": {
+      "size": 101032576,
+      "sha256": "b5efef3ff264081ce12f43d55c56fed4455484124e988edb032c04840c46ff2f",
+      "sourceUrl": "https://setup.rbxcdn.com/webclient/version-db62701aba0b4bcd-RobloxWebClient/WebClient.wasm.br",
+      "sourceType": "cdn",
+      "lastModified": "2026-11-03T17:46:17Z",
+      "trackedInGit": false
+    },
+    "audio-processor-fast.js": {
+      "size": 2038,
+      "sha256": "6b75b80b356febfff0f1d223963673d87b3c8564a276de560c473641c6c06cef",
+      "sourceUrl": "https://setup.rbxcdn.com/webclient/version-db62701aba0b4bcd-RobloxWebClient/audio-processor-fast.js",
+      "sourceType": "cdn",
+      "lastModified": "2026-11-03T17:46:13Z",
+      "trackedInGit": true
+    }
+  },
+  "releaseTag": "version-db62701aba0b4bcd",
+  "releasePageUrl": "https://github.com/vibegod69420/RobloxWebClientArchive/releases/tag/version-db62701aba0b4bcd",
+  "downloads": {
+    "full": {
+      "filename": "RobloxWebClient-0.746.0.7461265-version-db62701aba0b4bcd-full.zip",
+      "url": "https://github.com/vibegod69420/RobloxWebClientArchive/releases/download/version-db62701aba0b4bcd/RobloxWebClient-0.746.0.7461265-version-db62701aba0b4bcd-full.zip",
+      "size": 100133293,
+      "sha256": "9270c8e5c7fbfa0524799355a7c6c41915d017e90fdbfbc39da3cae473d9eb97",
+      "fileCount": 2868
+    },
+    "core": {
+      "filename": "RobloxWebClient-0.746.0.7461265-version-db62701aba0b4bcd-core.zip",
+      "url": "https://github.com/vibegod69420/RobloxWebClientArchive/releases/download/version-db62701aba0b4bcd/RobloxWebClient-0.746.0.7461265-version-db62701aba0b4bcd-core.zip",
+      "size": 35490613,
+      "sha256": "022be7d1ef924fe68d4fe8fccda6889cf043cbcf987a28a61f7cbae72ccdebe5",
+      "fileCount": 5
+    }
+  },
+  "diffSummary": {
+    "previousVersionHash": "version-75f1039cb4964863",
+    "previousRobloxVersion": "0.745.0.7451145",
+    "addedCount": 2,
+    "removedCount": 1,
+    "changedCount": 8,
+    "unchangedCount": 2853,
+    "totalSizeBefore": 86735208,
+    "totalSizeAfter": 117950490,
+    "sizeDelta": 31215282,
+    "wasmDelta": 517125
+  }
+}

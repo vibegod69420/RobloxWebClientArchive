@@ -1,0 +1,93 @@
+{
+  "versionHash": "version-aef21dbbee1e453e",
+  "robloxVersion": "0.749.0.7491426",
+  "previousVersionHash": "version-1ef59424f70d4932",
+  "previousRobloxVersion": "0.748.0.7481526",
+  "summary": {
+    "addedCount": 1,
+    "removedCount": 1,
+    "changedCount": 3,
+    "unchangedCount": 2909,
+    "totalSizeBefore": 129098078,
+    "totalSizeAfter": 130308845,
+    "sizeDelta": 1210767,
+    "wasmDelta": 1791097
+  },
+  "coreDiff": [
+    {
+      "file": "WasmPlayer.js",
+      "change": "modified",
+      "oldSize": 38371,
+      "newSize": 43618,
+      "delta": 5247
+    },
+    {
+      "file": "WebClient.fsindex.txt",
+      "change": "modified",
+      "oldSize": 56239,
+      "newSize": 56239,
+      "delta": 0
+    },
+    {
+      "file": "WebClient.js",
+      "change": "modified",
+      "oldSize": 165774,
+      "newSize": 171077,
+      "delta": 5303
+    },
+    {
+      "file": "WebClient.wasm",
+      "change": "modified",
+      "oldSize": 102268042,
+      "newSize": 104059139,
+      "delta": 1791097
+    },
+    {
+      "file": "client-settings-snapshot.json",
+      "change": "added",
+      "oldSize": 0,
+      "newSize": 1450045
+    },
+    {
+      "file": "client-version.json",
+      "change": "added",
+      "oldSize": 0,
+      "newSize": 117
+    }
+  ],
+  "added": [
+    {
+      "path": "/PlatformContent/pc/shared_compression_dictionaries/a2efd5754a08f408724fb4ddddc139a9ece835ccb7fd620517255ab955187eee.dict",
+      "size": 1584287
+    }
+  ],
+  "addedTruncated": 0,
+  "removed": [
+    {
+      "path": "/PlatformContent/pc/shared_compression_dictionaries/06a11b9007aec583915468186bc3ce7251250c16a99abf9d626c481e046d3ff9.dict",
+      "size": 1559106
+    }
+  ],
+  "removedTruncated": 0,
+  "changed": [
+    {
+      "path": "/ExtraContent/models/InExperience/InExperience.rbxm",
+      "oldSize": 15401092,
+      "newSize": 15714082,
+      "delta": 312990
+    },
+    {
+      "path": "/shaders/shaders_glsles3_web.pack",
+      "oldSize": 4930577,
+      "newSize": 5171229,
+      "delta": 240652
+    },
+    {
+      "path": "/shaders/shaders_webgpu.pack",
+      "oldSize": 31705416,
+      "newSize": 32337360,
+      "delta": 631944
+    }
+  ],
+  "changedTruncated": 0
+}

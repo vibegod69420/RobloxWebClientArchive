@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Roblox WebClient Archive — WASM Builds &amp; Assets</title>
+  <meta name="description" content="Automated preservation archive of Roblox WebClientApp (WebAssembly) builds, runtime scripts, manifests, shaders, and VFS assets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="4" y="4" width="16" height="16" rx="3" transform="rotate(14 12 12)" />
+            <rect x="9.5" y="9.5" width="5" height="5" rx="1" transform="rotate(14 12 12)" fill="currentColor" stroke="none" />
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">Roblox WebClient Archive</h1>
+          <p class="brand-sub">Automated preservation of <code>WebClientApp</code> WASM builds &amp; VFS assets</p>
+        </div>
+      </div>
+
+      <nav class="header-actions" aria-label="Primary">
+        <span class="live-pill" title="GitHub Actions checks clientsettings.roblox.com hourly">
+          <span class="pulse-dot"></span>
+          Hourly Auto-Sync
+        </span>
+        <a id="repo-link" class="btn btn-ghost" href="https://github.com/vibegod69420/RobloxWebClientArchive" target="_blank" rel="noopener">
+          GitHub Repo
+        </a>
+        <a id="latest-dl-link" class="btn btn-primary" href="#versions">
+          Latest Build
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero-stats" id="stats-grid" aria-label="Archive statistics">
+      <div class="stat-card">
+        <span class="stat-label">Archived Versions</span>
+        <strong class="stat-value" id="stat-total">—</strong>
+        <span class="stat-meta" id="stat-breakdown">Loading catalog…</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Latest Build</span>
+        <strong class="stat-value mono" id="stat-latest-ver">—</strong>
+        <span class="stat-meta mono" id="stat-latest-hash">—</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Latest WASM Binary</span>
+        <strong class="stat-value" id="stat-latest-wasm">—</strong>
+        <span class="stat-meta" id="stat-latest-date">—</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-label">Total Archive Volume</span>
+        <strong class="stat-value" id="stat-total-size">—</strong>
+        <span class="stat-meta" id="stat-updated">—</span>
+      </div>
+    </section>
+
+    <section class="controls-bar" aria-label="Filter versions">
+      <div class="search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="M20 20l-3.5-3.5" stroke-linecap="round" />
+        </svg>
+        <input
+          id="search-input"
+          type="search"
+          placeholder="Filter by version hash, build number (e.g. 0.749), or manifest format…"
+          autocomplete="off"
+        />
+      </div>
+
+      <div class="filter-pills" role="group" aria-label="Filter by archive status">
+        <button class="pill active" data-filter="all">All</button>
+        <button class="pill" data-filter="complete">Complete (CDN)</button>
+        <button class="pill" data-filter="wayback">Wayback Partial</button>
+        <button class="pill" data-filter="fsindex">fsindex</button>
+        <button class="pill" data-filter="metadata">metadata.json</button>
+      </div>
+
+      <select id="sort-select" class="sort-select" aria-label="Sort versions">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="wasm-desc">Largest WASM</option>
+        <option value="files-desc">Most files</option>
+      </select>
+    </section>
+
+    <section id="versions" class="versions-list" aria-live="polite">
+      <div class="loading-state">Loading archived WebClientApp versions…</div>
+    </section>
+
+    <section class="info-banner">
+      <div class="info-col">
+        <h2>What is inside each ZIP?</h2>
+        <ul>
+          <li><strong>Full Archive (.zip):</strong> <code>WebClient.wasm</code>, <code>WebClient.js</code>, <code>WasmPlayer.js</code>, <code>audio-processor-fast.js</code>, manifest (<code>WebClient.fsindex.txt</code> or <code>WebClient.metadata.json</code>), every VFS asset (<code>content/</code>, <code>ExtraContent/</code>, <code>PlatformContent/</code>, <code>shaders/</code>), plus SHA-256 provenance reports.</li>
+          <li><strong>WASM + Core (.zip):</strong> Lightweight reverse-engineering bundle containing the WebAssembly binary, JS loader/glue scripts, AudioWorklet processor, manifest, and flags snapshot without the ~90 MB of fonts/textures/models.</li>
+        </ul>
+      </div>
+      <div class="info-col">
+        <h2>How automatic updates work</h2>
+        <p>
+          A scheduled GitHub Actions workflow polls
+          <code>clientsettings.roblox.com/v2/client-version/WebClientApp</code> every hour.
+          When Roblox deploys a new <code>version-*</code> hash to <code>setup.rbxcdn.com/webclient/</code>,
+          the archiver downloads and verifies every file, packages both ZIP archives into a GitHub Release,
+          commits manifests, JS glue scripts, and diffs to Git, and automatically redeploys this page.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Roblox WebClient Archive — Independent preservation &amp; research archive. Not affiliated with Roblox Corporation.</span>
+      <span id="footer-generated" class="mono"></span>
+    </div>
+  </footer>
+
+  <!-- Inspector Modal -->
+  <div id="inspector-modal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <div class="modal-title-row">
+            <h2 id="modal-title" class="mono">—</h2>
+            <span id="modal-status-badge" class="badge"></span>
+          </div>
+          <p id="modal-subtitle" class="modal-subtitle"></p>
+        </div>
+        <button id="modal-close" class="btn-icon" aria-label="Close inspector">&times;</button>
+      </div>
+
+      <div class="modal-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="overview" role="tab" aria-selected="true">Overview &amp; Checksums</button>
+        <button class="tab-btn" data-tab="core" role="tab" aria-selected="false">Core Runtime Files</button>
+        <button class="tab-btn" data-tab="vfs" role="tab" aria-selected="false">VFS Manifest Explorer</button>
+        <button class="tab-btn" data-tab="diff" role="tab" aria-selected="false">Diff vs Previous</button>
+      </div>
+
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>

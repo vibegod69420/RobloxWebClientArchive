@@ -1,0 +1,103 @@
+{
+  "versionHash": "version-f807b21caba84809",
+  "robloxVersion": "0.747.0.7471481",
+  "previousVersionHash": "version-db62701aba0b4bcd",
+  "previousRobloxVersion": "0.746.0.7461265",
+  "summary": {
+    "addedCount": 5,
+    "removedCount": 1,
+    "changedCount": 4,
+    "unchangedCount": 2858,
+    "totalSizeBefore": 117950490,
+    "totalSizeAfter": 118221814,
+    "sizeDelta": 271324,
+    "wasmDelta": 849771
+  },
+  "coreDiff": [
+    {
+      "file": "WasmPlayer.js",
+      "change": "modified",
+      "oldSize": 34141,
+      "newSize": 34398,
+      "delta": 257
+    },
+    {
+      "file": "WebClient.js",
+      "change": "modified",
+      "oldSize": 130421,
+      "newSize": 132623,
+      "delta": 2202
+    },
+    {
+      "file": "WebClient.metadata.json",
+      "change": "modified",
+      "oldSize": 222168,
+      "newSize": 222522,
+      "delta": 354
+    },
+    {
+      "file": "WebClient.wasm",
+      "change": "modified",
+      "oldSize": 101032576,
+      "newSize": 101882347,
+      "delta": 849771
+    }
+  ],
+  "added": [
+    {
+      "path": "/ExtraContent/textures/ui/LuaApp/graphic/app_icon_Classic.png",
+      "size": 15933
+    },
+    {
+      "path": "/ExtraContent/textures/ui/LuaApp/graphic/app_icon_Default.png",
+      "size": 8989
+    },
+    {
+      "path": "/ExtraContent/textures/ui/LuaApp/graphic/app_icon_Halloween2026.png",
+      "size": 53279
+    },
+    {
+      "path": "/PlatformContent/pc/shared_compression_dictionaries/c0101e39d0563e9590a0ab27f90e91ea36d6bcfdf99add6915870c306a286479.dict",
+      "size": 1548125
+    },
+    {
+      "path": "/content/avatar/scripts/humanoidAnimateR15_DEPRECATED_20261026.lua",
+      "size": 32606
+    }
+  ],
+  "addedTruncated": 0,
+  "removed": [
+    {
+      "path": "/PlatformContent/pc/shared_compression_dictionaries/b80a8016163ae58891a14b51aec71f7e307963255b4ac92d955644daeda6bf85.dict",
+      "size": 1520989
+    }
+  ],
+  "removedTruncated": 0,
+  "changed": [
+    {
+      "path": "/ExtraContent/models/InExperience/InExperience.rbxm",
+      "oldSize": 14727585,
+      "newSize": 14812602,
+      "delta": 85017
+    },
+    {
+      "path": "/content/avatar/scripts/humanoidAnimateR15.lua",
+      "oldSize": 32606,
+      "newSize": 35945,
+      "delta": 3339
+    },
+    {
+      "path": "/shaders/shaders_glsles3_web.pack",
+      "oldSize": 4303134,
+      "newSize": 4320867,
+      "delta": 17733
+    },
+    {
+      "path": "/shaders/shaders_webgpu.pack",
+      "oldSize": 30717235,
+      "newSize": 30744527,
+      "delta": 27292
+    }
+  ],
+  "changedTruncated": 0
+}

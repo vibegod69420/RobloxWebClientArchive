@@ -1,0 +1,87 @@
+{
+  "versionHash": "version-f4a4dba57f874ad0",
+  "robloxVersion": "0.745.0.7451142",
+  "releaseDate": "2026-10-28T02:28:35Z",
+  "archivedAt": "2026-12-04T10:55:21Z",
+  "source": "wayback",
+  "status": "partial",
+  "cdnBaseUrl": "https://setup.rbxcdn.com/webclient/version-f4a4dba57f874ad0-RobloxWebClient",
+  "manifestFile": "WebClient.metadata.json",
+  "manifestFormat": "metadata",
+  "counts": {
+    "coreFiles": 3,
+    "vfsDeclaredFiles": 30566,
+    "vfsDownloadedFiles": 1,
+    "totalDownloadedFiles": 4,
+    "missingFiles": 30568
+  },
+  "sizes": {
+    "wasmBytes": 101275588,
+    "vfsDeclaredBytes": 198613256,
+    "totalDownloadedBytes": 104573579
+  },
+  "directoryBreakdown": {
+    "ExtraContent": {
+      "files": 28415,
+      "bytes": 138485911
+    },
+    "PlatformContent": {
+      "files": 51,
+      "bytes": 26746537
+    },
+    "content": {
+      "files": 2097,
+      "bytes": 29141080
+    },
+    "shaders": {
+      "files": 3,
+      "bytes": 4239728
+    }
+  },
+  "coreFiles": {
+    "WebClient.metadata.json": {
+      "size": 3295454,
+      "sha256": "64a25c194035ecdd893edee7687824b90de518db8ea17067caf97d4b68c31cf3",
+      "sourceUrl": "https://web.archive.org/web/20261028022835id_/https://setup.rbxcdn.com/webclient/version-f4a4dba57f874ad0-RobloxWebClient/WebClient.metadata.json",
+      "sourceType": "wayback",
+      "lastModified": "2026-10-28T02:28:35Z",
+      "trackedInGit": true
+    },
+    "WebClient.wasm": {
+      "size": 101275588,
+      "sha256": "ffeb536af6b51f19fbeeeae1edc58f20545a241a6440fe23fd613442dc512073",
+      "sourceUrl": "https://web.archive.org/web/20261028095041id_/https://setup.rbxcdn.com/webclient/version-f4a4dba57f874ad0-RobloxWebClient/WebClient.wasm",
+      "sourceType": "wayback",
+      "lastModified": "2026-10-28T09:50:41Z",
+      "trackedInGit": false
+    },
+    "WebFlags.json": {
+      "size": 156,
+      "sha256": "aca38f81b547dd44a2a57c2c347e81081d6a7a96e6ad4f6bca6a780237e7a0f4",
+      "sourceUrl": "https://web.archive.org/web/20261028094936id_/https://setup.rbxcdn.com/webclient/version-f4a4dba57f874ad0-RobloxWebClient/WebFlags.json",
+      "sourceType": "wayback",
+      "lastModified": "2026-10-28T09:49:36Z",
+      "trackedInGit": true
+    }
+  },
+  "releaseTag": "version-f4a4dba57f874ad0",
+  "releasePageUrl": "https://github.com/vibegod69420/RobloxWebClientArchive/releases/tag/version-f4a4dba57f874ad0",
+  "downloads": {
+    "full": {
+      "filename": "RobloxWebClient-0.745.0.7451142-version-f4a4dba57f874ad0-full.zip",
+      "url": "https://github.com/vibegod69420/RobloxWebClientArchive/releases/download/version-f4a4dba57f874ad0/RobloxWebClient-0.745.0.7451142-version-f4a4dba57f874ad0-full.zip",
+      "size": 34836097,
+      "sha256": "655e149e2ca5832c04d377dc7ed90aedd5838deac64f8e72991125bbe8ed86f5",
+      "fileCount": 4
+    },
+    "core": {
+      "filename": "RobloxWebClient-0.745.0.7451142-version-f4a4dba57f874ad0-core.zip",
+      "url": "https://github.com/vibegod69420/RobloxWebClientArchive/releases/download/version-f4a4dba57f874ad0/RobloxWebClient-0.745.0.7451142-version-f4a4dba57f874ad0-core.zip",
+      "size": 34835077,
+      "sha256": "c5b403792063926b1d997df29ef972066c92233fcb095b1cdd07c6e9cdb9ffde",
+      "fileCount": 3
+    }
+  },
+  "notes": "This initial WebClientApp build was pulled from setup.rbxcdn.com shortly after deployment (likely because it included 30,566 ExtraContent & hidden/rcc files). Recovered from the Internet Archive Wayback Machine: complete WebClient.wasm binary, full 30,566-entry WebClient.metadata.json, WebFlags.json, and content/hidden/rcc/modules/BotInfo.lua.",
+  "diffSummary": null
+}

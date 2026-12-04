@@ -1,0 +1,16 @@
+# Generated ZIP bundles and temporary download workspaces (uploaded to GitHub Releases)
+dist/
+work/
+_site/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+*.log

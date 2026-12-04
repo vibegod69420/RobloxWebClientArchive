@@ -1,0 +1,288 @@
+{
+  "versionHash": "version-1ef59424f70d4932",
+  "robloxVersion": "0.748.0.7481526",
+  "previousVersionHash": "version-f807b21caba84809",
+  "previousRobloxVersion": "0.747.0.7471481",
+  "summary": {
+    "addedCount": 47,
+    "removedCount": 1,
+    "changedCount": 6,
+    "unchangedCount": 2860,
+    "totalSizeBefore": 118221814,
+    "totalSizeAfter": 129098078,
+    "sizeDelta": 10876264,
+    "wasmDelta": 385695
+  },
+  "coreDiff": [
+    {
+      "file": "WasmPlayer.js",
+      "change": "modified",
+      "oldSize": 34398,
+      "newSize": 38371,
+      "delta": 3973
+    },
+    {
+      "file": "WebClient.fsindex.txt",
+      "change": "added",
+      "oldSize": 0,
+      "newSize": 56239
+    },
+    {
+      "file": "WebClient.js",
+      "change": "modified",
+      "oldSize": 132623,
+      "newSize": 165774,
+      "delta": 33151
+    },
+    {
+      "file": "WebClient.metadata.json",
+      "change": "removed",
+      "oldSize": 222522,
+      "newSize": 0
+    },
+    {
+      "file": "WebClient.wasm",
+      "change": "modified",
+      "oldSize": 101882347,
+      "newSize": 102268042,
+      "delta": 385695
+    }
+  ],
+  "added": [
+    {
+      "path": "/PlatformContent/android/textures/plastic/diffuse.dds",
+      "size": 349663
+    },
+    {
+      "path": "/PlatformContent/android/textures/plastic/normal.dds",
+      "size": 1398268
+    },
+    {
+      "path": "/PlatformContent/android/textures/plastic/normaldetail.ktx",
+      "size": 174880
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/indoor512_bk.tex",
+      "size": 174880
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/indoor512_dn.tex",
+      "size": 174880
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/indoor512_ft.tex",
+      "size": 174880
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/indoor512_lf.tex",
+      "size": 174880
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/indoor512_rt.tex",
+      "size": 174880
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/indoor512_up.tex",
+      "size": 174880
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/sky512_bk.tex",
+      "size": 699172
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/sky512_dn.tex",
+      "size": 699172
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/sky512_ft.tex",
+      "size": 699172
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/sky512_lf.tex",
+      "size": 699172
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/sky512_rt.tex",
+      "size": 699172
+    },
+    {
+      "path": "/PlatformContent/android/textures/sky/sky512_up.tex",
+      "size": 699172
+    },
+    {
+      "path": "/PlatformContent/android/textures/studs.dds",
+      "size": 349663
+    },
+    {
+      "path": "/PlatformContent/android/textures/wangIndex.dds",
+      "size": 32896
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_01.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_02.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_03.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_04.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_05.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_06.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_07.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_08.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_09.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_10.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_11.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_12.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_13.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_14.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_15.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_16.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_17.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_18.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_19.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_20.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_21.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_22.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_23.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_24.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/android/textures/water/normal_25.ktx",
+      "size": 43804
+    },
+    {
+      "path": "/PlatformContent/pc/shared_compression_dictionaries/06a11b9007aec583915468186bc3ce7251250c16a99abf9d626c481e046d3ff9.dict",
+      "size": 1559106
+    },
+    {
+      "path": "/content/avatar/abilities/AvatarAbilitiesCharacter_oneLine.rbxm",
+      "size": 4195
+    },
+    {
+      "path": "/content/avatar/abilities/AvatarAbilitiesPlayer_oneLine.rbxm",
+      "size": 366
+    },
+    {
+      "path": "/content/avatar/ugcValidation/CurveAnimTemplateRigClassicR15.rbxm",
+      "size": 19509
+    },
+    {
+      "path": "/content/avatar/ugcValidation/CurveAnimTemplateRigR15Plus.rbxm",
+      "size": 30241
+    }
+  ],
+  "addedTruncated": 0,
+  "removed": [
+    {
+      "path": "/PlatformContent/pc/shared_compression_dictionaries/c0101e39d0563e9590a0ab27f90e91ea36d6bcfdf99add6915870c306a286479.dict",
+      "size": 1548125
+    }
+  ],
+  "removedTruncated": 0,
+  "changed": [
+    {
+      "path": "/ExtraContent/models/InExperience/InExperience.rbxm",
+      "oldSize": 14812602,
+      "newSize": 15401092,
+      "delta": 588490
+    },
+    {
+      "path": "/content/guac/defaultConfigs/GuacDefaultPolicy-CJVDist.json",
+      "oldSize": 10543,
+      "newSize": 12910,
+      "delta": 2367
+    },
+    {
+      "path": "/content/guac/defaultConfigs/GuacDefaultPolicy-GlobalDist.json",
+      "oldSize": 10170,
+      "newSize": 12537,
+      "delta": 2367
+    },
+    {
+      "path": "/content/guac/defaultConfigs/GuacDefaultPolicy-VNGGamesDist.json",
+      "oldSize": 10365,
+      "newSize": 12732,
+      "delta": 2367
+    },
+    {
+      "path": "/shaders/shaders_glsles3_web.pack",
+      "oldSize": 4320867,
+      "newSize": 4930577,
+      "delta": 609710
+    },
+    {
+      "path": "/shaders/shaders_webgpu.pack",
+      "oldSize": 30744527,
+      "newSize": 31705416,
+      "delta": 960889
+    }
+  ],
+  "changedTruncated": 0
+}
