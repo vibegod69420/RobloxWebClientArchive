@@ -1,0 +1,169 @@
+{
+  "versionHash": "version-a18da18acb61485c",
+  "robloxVersion": "0.750.11.7502041",
+  "previousVersionHash": "version-aef21dbbee1e453e",
+  "previousRobloxVersion": "0.749.0.7491426",
+  "summary": {
+    "addedCount": 5,
+    "removedCount": 2,
+    "changedCount": 12,
+    "unchangedCount": 2899,
+    "totalSizeBefore": 130308845,
+    "totalSizeAfter": 143059747,
+    "sizeDelta": 12750902,
+    "wasmDelta": -156167
+  },
+  "coreDiff": [
+    {
+      "file": "WasmPlayer.js",
+      "change": "modified",
+      "oldSize": 43618,
+      "newSize": 45403,
+      "delta": 1785
+    },
+    {
+      "file": "WebClient.fsindex.txt",
+      "change": "modified",
+      "oldSize": 56239,
+      "newSize": 56351,
+      "delta": 112
+    },
+    {
+      "file": "WebClient.js",
+      "change": "modified",
+      "oldSize": 171077,
+      "newSize": 180730,
+      "delta": 9653
+    },
+    {
+      "file": "WebClient.wasm",
+      "change": "modified",
+      "oldSize": 104059139,
+      "newSize": 103902972,
+      "delta": -156167
+    },
+    {
+      "file": "client-settings-snapshot.json",
+      "change": "modified",
+      "oldSize": 1450045,
+      "newSize": 1471212,
+      "delta": 21167
+    },
+    {
+      "file": "client-version.json",
+      "change": "modified",
+      "oldSize": 117,
+      "newSize": 118,
+      "delta": 1
+    }
+  ],
+  "added": [
+    {
+      "path": "/content/avatar/scripts/humanoidAnimateSAuth/RunAnimate.Client.lua",
+      "size": 527
+    },
+    {
+      "path": "/content/avatar/scripts/humanoidAnimateSAuth/RunAnimate.Server.lua",
+      "size": 40
+    },
+    {
+      "path": "/content/avatar/scripts/humanoidAnimateSAuth/humanoidAnimateSAuth.lua",
+      "size": 58370
+    },
+    {
+      "path": "/content/avatar/scripts/humanoidAnimateSAuth/humanoidAnimateSAuth_DEPRECATED_20261026.lua",
+      "size": 54988
+    },
+    {
+      "path": "/content/avatar/scripts/humanoidR15AnimateLiveUpdates.lua",
+      "size": 26086
+    }
+  ],
+  "addedTruncated": 0,
+  "removed": [
+    {
+      "path": "/ExtraContent/textures/ui/LuaApp/graphic/starburst_center_classic_kids_dark.png",
+      "size": 23313
+    },
+    {
+      "path": "/ExtraContent/textures/ui/LuaApp/graphic/starburst_center_classic_kids_light.png",
+      "size": 27137
+    }
+  ],
+  "removedTruncated": 0,
+  "changed": [
+    {
+      "path": "/ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_1x_3.png",
+      "oldSize": 57426,
+      "newSize": 57466,
+      "delta": 40
+    },
+    {
+      "path": "/ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_2x_3.png",
+      "oldSize": 32681,
+      "newSize": 32202,
+      "delta": -479
+    },
+    {
+      "path": "/ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_2x_5.png",
+      "oldSize": 91575,
+      "newSize": 91186,
+      "delta": -389
+    },
+    {
+      "path": "/ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_3x_5.png",
+      "oldSize": 97862,
+      "newSize": 96584,
+      "delta": -1278
+    },
+    {
+      "path": "/ExtraContent/LuaPackages/Packages/_Index/FoundationImages/FoundationImages/SpriteSheets/img_set_3x_7.png",
+      "oldSize": 57661,
+      "newSize": 57505,
+      "delta": -156
+    },
+    {
+      "path": "/ExtraContent/models/InExperience/InExperience.rbxm",
+      "oldSize": 15714082,
+      "newSize": 16213491,
+      "delta": 499409
+    },
+    {
+      "path": "/content/configs/PerformanceConfigs/rofiler.js",
+      "oldSize": 408211,
+      "newSize": 408265,
+      "delta": 54
+    },
+    {
+      "path": "/content/guac/defaultConfigs/GuacDefaultPolicy-CJVDist.json",
+      "oldSize": 12910,
+      "newSize": 13033,
+      "delta": 123
+    },
+    {
+      "path": "/content/guac/defaultConfigs/GuacDefaultPolicy-GlobalDist.json",
+      "oldSize": 12537,
+      "newSize": 12660,
+      "delta": 123
+    },
+    {
+      "path": "/content/guac/defaultConfigs/GuacDefaultPolicy-VNGGamesDist.json",
+      "oldSize": 12732,
+      "newSize": 12855,
+      "delta": 123
+    },
+    {
+      "path": "/shaders/shaders_glsles3_web.pack",
+      "oldSize": 5171229,
+      "newSize": 5475822,
+      "delta": 304593
+    },
+    {
+      "path": "/shaders/shaders_webgpu.pack",
+      "oldSize": 32337360,
+      "newSize": 44196538,
+      "delta": 11859178
+    }
+  ],
+  "changedTruncated": 0
+}
