@@ -115,15 +115,15 @@
     }
   },
   "diffSummary": {
-    "previousVersionHash": "version-aef21dbbee1e453e",
-    "previousRobloxVersion": "0.749.0.7491426",
-    "addedCount": 5,
-    "removedCount": 2,
-    "changedCount": 12,
-    "unchangedCount": 2899,
-    "totalSizeBefore": 130308845,
+    "previousVersionHash": "version-caf746c043ce4ed8",
+    "previousRobloxVersion": "0.750.0.7502041",
+    "addedCount": 0,
+    "removedCount": 0,
+    "changedCount": 1,
+    "unchangedCount": 2915,
+    "totalSizeBefore": 143059926,
     "totalSizeAfter": 143059747,
-    "sizeDelta": 12750902,
-    "wasmDelta": -156167
+    "sizeDelta": -179,
+    "wasmDelta": -4064463
   }
 }
