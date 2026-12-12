@@ -1,0 +1,73 @@
+{
+  "versionHash": "version-1731910c86384bae",
+  "robloxVersion": "0.750.11.7502045",
+  "previousVersionHash": "version-a18da18acb61485c",
+  "previousRobloxVersion": "0.750.11.7502041",
+  "summary": {
+    "addedCount": 0,
+    "removedCount": 0,
+    "changedCount": 1,
+    "unchangedCount": 2915,
+    "totalSizeBefore": 143059747,
+    "totalSizeAfter": 143060059,
+    "sizeDelta": 312,
+    "wasmDelta": 6421
+  },
+  "coreDiff": [
+    {
+      "file": "WasmPlayer.js",
+      "change": "modified",
+      "oldSize": 45403,
+      "newSize": 45500,
+      "delta": 97
+    },
+    {
+      "file": "WebClient.fsindex.txt",
+      "change": "modified",
+      "oldSize": 56351,
+      "newSize": 56351,
+      "delta": 0
+    },
+    {
+      "file": "WebClient.js",
+      "change": "modified",
+      "oldSize": 180730,
+      "newSize": 180732,
+      "delta": 2
+    },
+    {
+      "file": "WebClient.wasm",
+      "change": "modified",
+      "oldSize": 103902972,
+      "newSize": 103909393,
+      "delta": 6421
+    },
+    {
+      "file": "client-settings-snapshot.json",
+      "change": "modified",
+      "oldSize": 1471212,
+      "newSize": 1482241,
+      "delta": 11029
+    },
+    {
+      "file": "client-version.json",
+      "change": "modified",
+      "oldSize": 118,
+      "newSize": 118,
+      "delta": 0
+    }
+  ],
+  "added": [],
+  "addedTruncated": 0,
+  "removed": [],
+  "removedTruncated": 0,
+  "changed": [
+    {
+      "path": "/ExtraContent/models/InExperience/InExperience.rbxm",
+      "oldSize": 16213491,
+      "newSize": 16213803,
+      "delta": 312
+    }
+  ],
+  "changedTruncated": 0
+}

@@ -1,20 +1,149 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T05:43:51Z",
+  "generatedAt": "2026-12-12T05:53:34Z",
   "repository": "vibegod69420/RobloxWebClientArchive",
   "repositoryUrl": "https://github.com/vibegod69420/RobloxWebClientArchive",
   "clientSettingsEndpoint": "https://clientsettings.roblox.com/v2/client-version/WebClientApp",
   "stats": {
-    "totalVersions": 8,
-    "completeVersions": 7,
+    "totalVersions": 9,
+    "completeVersions": 8,
     "waybackVersions": 1,
-    "totalFullZipBytes": 755577136,
-    "totalCoreZipBytes": 288580034,
-    "latestRobloxVersion": "0.750.11.7502041",
-    "latestVersionHash": "version-a18da18acb61485c",
-    "latestReleaseDate": "2026-12-07T22:44:21Z"
+    "totalFullZipBytes": 862528527,
+    "totalCoreZipBytes": 325171123,
+    "latestRobloxVersion": "0.750.11.7502045",
+    "latestVersionHash": "version-1731910c86384bae",
+    "latestReleaseDate": "2026-12-11T19:51:36Z"
   },
   "versions": [
+    {
+      "versionHash": "version-1731910c86384bae",
+      "robloxVersion": "0.750.11.7502045",
+      "releaseDate": "2026-12-11T19:51:36Z",
+      "archivedAt": "2026-12-12T05:53:18Z",
+      "source": "cdn",
+      "status": "complete",
+      "cdnBaseUrl": "https://setup.rbxcdn.com/webclient/version-1731910c86384bae-RobloxWebClient",
+      "manifestFile": "WebClient.fsindex.txt",
+      "manifestFormat": "fsindex",
+      "counts": {
+        "coreFiles": 7,
+        "vfsDeclaredFiles": 2916,
+        "vfsDownloadedFiles": 2916,
+        "totalDownloadedFiles": 2923,
+        "missingFiles": 0
+      },
+      "sizes": {
+        "wasmBytes": 103909393,
+        "vfsDeclaredBytes": 143060059,
+        "totalDownloadedBytes": 248736432
+      },
+      "directoryBreakdown": {
+        "ExtraContent": {
+          "files": 755,
+          "bytes": 29206279
+        },
+        "PlatformContent": {
+          "files": 93,
+          "bytes": 35484053
+        },
+        "content": {
+          "files": 2066,
+          "bytes": 28697367
+        },
+        "shaders": {
+          "files": 2,
+          "bytes": 49672360
+        }
+      },
+      "coreFiles": {
+        "WasmPlayer.js": {
+          "size": 45500,
+          "sha256": "1e9b55699f0dd5bd94d7884d19f069770844f9cbfe34efa63f4a555e759840f1",
+          "sourceUrl": "https://setup.rbxcdn.com/webclient/version-1731910c86384bae-RobloxWebClient/WasmPlayer.js",
+          "sourceType": "cdn",
+          "lastModified": "2026-12-11T19:51:36Z",
+          "trackedInGit": true
+        },
+        "WebClient.fsindex.txt": {
+          "size": 56351,
+          "sha256": "0f6ed38a6e96b9321dbe739de40c0902e665a2f89e5b26d880aa35f9dd0eb501",
+          "sourceUrl": "https://setup.rbxcdn.com/webclient/version-1731910c86384bae-RobloxWebClient/WebClient.fsindex.txt",
+          "sourceType": "cdn",
+          "lastModified": "2026-12-11T19:51:36Z",
+          "trackedInGit": true
+        },
+        "WebClient.js": {
+          "size": 180732,
+          "sha256": "7fcb8df668a94efad2c9d672e5b1e71a1af49a3c7cb5e42534346467532d76e3",
+          "sourceUrl": "https://setup.rbxcdn.com/webclient/version-1731910c86384bae-RobloxWebClient/WebClient.js",
+          "sourceType": "cdn",
+          "lastModified": "2026-12-11T19:51:36Z",
+          "trackedInGit": true
+        },
+        "WebClient.wasm": {
+          "size": 103909393,
+          "sha256": "ae8b91053c7cf1e1a9a2754cf8a4424cf4b9463fa47ae8b0b5f791e64da411bd",
+          "sourceUrl": "https://setup.rbxcdn.com/webclient/version-1731910c86384bae-RobloxWebClient/WebClient.wasm.br",
+          "sourceType": "cdn",
+          "lastModified": "2026-12-11T19:51:40Z",
+          "trackedInGit": false
+        },
+        "audio-processor-fast.js": {
+          "size": 2038,
+          "sha256": "6b75b80b356febfff0f1d223963673d87b3c8564a276de560c473641c6c06cef",
+          "sourceUrl": "https://setup.rbxcdn.com/webclient/version-1731910c86384bae-RobloxWebClient/audio-processor-fast.js",
+          "sourceType": "cdn",
+          "lastModified": "2026-12-11T19:51:36Z",
+          "trackedInGit": true
+        },
+        "client-settings-snapshot.json": {
+          "size": 1482241,
+          "sha256": "8ec9c92ae9dd2c1042b5c8f59725d15f36775c573b991c58a2a04d84db83e957",
+          "sourceUrl": "https://clientsettings.roblox.com/v2/settings/application/WebClientApp",
+          "sourceType": "cdn",
+          "lastModified": null,
+          "trackedInGit": false
+        },
+        "client-version.json": {
+          "size": 118,
+          "sha256": "10943f7e4055db4dc037cba96e01daeb4dd58ba2b9f49e18fbf031e6cd4abdae",
+          "sourceUrl": "https://clientsettings.roblox.com/v2/client-version/WebClientApp",
+          "sourceType": "cdn",
+          "lastModified": null,
+          "trackedInGit": true
+        }
+      },
+      "releaseTag": "version-1731910c86384bae",
+      "releasePageUrl": "https://github.com/vibegod69420/RobloxWebClientArchive/releases/tag/version-1731910c86384bae",
+      "downloads": {
+        "full": {
+          "filename": "RobloxWebClient-0.750.11.7502045-version-1731910c86384bae-full.zip",
+          "url": "https://github.com/vibegod69420/RobloxWebClientArchive/releases/download/version-1731910c86384bae/RobloxWebClient-0.750.11.7502045-version-1731910c86384bae-full.zip",
+          "size": 106951391,
+          "sha256": "40b174b80f7c119d336577d6a8aeed233fd693945b819dfcf6569e24bc3aa164",
+          "fileCount": 2923
+        },
+        "core": {
+          "filename": "RobloxWebClient-0.750.11.7502045-version-1731910c86384bae-core.zip",
+          "url": "https://github.com/vibegod69420/RobloxWebClientArchive/releases/download/version-1731910c86384bae/RobloxWebClient-0.750.11.7502045-version-1731910c86384bae-core.zip",
+          "size": 36591089,
+          "sha256": "45c51c6f39268ae3a4818fbcba620af069c10f04c1f8b913c3672d04dbb5ef4f",
+          "fileCount": 7
+        }
+      },
+      "diffSummary": {
+        "previousVersionHash": "version-a18da18acb61485c",
+        "previousRobloxVersion": "0.750.11.7502041",
+        "addedCount": 0,
+        "removedCount": 0,
+        "changedCount": 1,
+        "unchangedCount": 2915,
+        "totalSizeBefore": 143059747,
+        "totalSizeAfter": 143060059,
+        "sizeDelta": 312,
+        "wasmDelta": 6421
+      }
+    },
     {
       "versionHash": "version-a18da18acb61485c",
       "robloxVersion": "0.750.11.7502041",
