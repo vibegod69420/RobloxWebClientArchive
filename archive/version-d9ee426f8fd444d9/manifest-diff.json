@@ -1,0 +1,119 @@
+{
+  "versionHash": "version-d9ee426f8fd444d9",
+  "robloxVersion": "0.751.11.7511593",
+  "previousVersionHash": "version-1731910c86384bae",
+  "previousRobloxVersion": "0.750.11.7502045",
+  "summary": {
+    "addedCount": 1,
+    "removedCount": 1,
+    "changedCount": 7,
+    "unchangedCount": 2908,
+    "totalSizeBefore": 143060059,
+    "totalSizeAfter": 136064411,
+    "sizeDelta": -6995648,
+    "wasmDelta": 4892617
+  },
+  "coreDiff": [
+    {
+      "file": "WasmPlayer.js",
+      "change": "modified",
+      "oldSize": 45500,
+      "newSize": 48907,
+      "delta": 3407
+    },
+    {
+      "file": "WebClient.fsindex.txt",
+      "change": "modified",
+      "oldSize": 56351,
+      "newSize": 56351,
+      "delta": 0
+    },
+    {
+      "file": "WebClient.js",
+      "change": "modified",
+      "oldSize": 180732,
+      "newSize": 192237,
+      "delta": 11505
+    },
+    {
+      "file": "WebClient.wasm",
+      "change": "modified",
+      "oldSize": 103909393,
+      "newSize": 108802010,
+      "delta": 4892617
+    },
+    {
+      "file": "client-settings-snapshot.json",
+      "change": "modified",
+      "oldSize": 1482241,
+      "newSize": 1506432,
+      "delta": 24191
+    },
+    {
+      "file": "client-version.json",
+      "change": "modified",
+      "oldSize": 118,
+      "newSize": 118,
+      "delta": 0
+    }
+  ],
+  "added": [
+    {
+      "path": "/PlatformContent/pc/shared_compression_dictionaries/749afc932788ca787d1c467f43d2724de0fdc3542d41c75e5e91e2a554c62fb8.dict",
+      "size": 1664484
+    }
+  ],
+  "addedTruncated": 0,
+  "removed": [
+    {
+      "path": "/PlatformContent/pc/shared_compression_dictionaries/a2efd5754a08f408724fb4ddddc139a9ece835ccb7fd620517255ab955187eee.dict",
+      "size": 1584287
+    }
+  ],
+  "removedTruncated": 0,
+  "changed": [
+    {
+      "path": "/ExtraContent/LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/Font/BuilderIcons-Filled.ttf",
+      "oldSize": 233540,
+      "newSize": 244464,
+      "delta": 10924
+    },
+    {
+      "path": "/ExtraContent/LuaPackages/Packages/_Index/BuilderIcons/BuilderIcons/Font/BuilderIcons-Regular.ttf",
+      "oldSize": 258752,
+      "newSize": 270956,
+      "delta": 12204
+    },
+    {
+      "path": "/ExtraContent/models/InExperience/InExperience.rbxm",
+      "oldSize": 16213803,
+      "newSize": 16539413,
+      "delta": 325610
+    },
+    {
+      "path": "/ExtraContent/places/Mobile.rbxl",
+      "oldSize": 147973,
+      "newSize": 157383,
+      "delta": 9410
+    },
+    {
+      "path": "/ExtraContent/translations/CoreScriptLocalizationTrimmed.csv",
+      "oldSize": 406834,
+      "newSize": 380092,
+      "delta": -26742
+    },
+    {
+      "path": "/shaders/shaders_glsles3_web.pack",
+      "oldSize": 5475822,
+      "newSize": 5027200,
+      "delta": -448622
+    },
+    {
+      "path": "/shaders/shaders_webgpu.pack",
+      "oldSize": 44196538,
+      "newSize": 37237909,
+      "delta": -6958629
+    }
+  ],
+  "changedTruncated": 0
+}
